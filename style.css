@@ -1,0 +1,194 @@
+/* 
+body{
+    background-color: blanchedalmond;
+}
+div{
+    background-color: aqua;
+    width: 100%;
+    height: 400px;
+}
+img{
+    width: 100%;
+    height: 50%;
+}
+b{
+    background-color: red;
+}
+
+.digit{
+    color: Green;
+    font-weight: bolder;
+    font-size: 32px;
+    font-size: 1.5em;
+    
+}
+
+#lorem{
+  font-family: "Playwrite AT", cursive;
+}
+
+#bold{
+  font-family: "Federant";
+  font-weight: 400;
+  font-style: normal;
+}
+
+#navbar{
+    background-color: grey;
+    width: 100%;
+    height: 20%;
+    border: 5px solid black;
+    border-radius: 50px;
+
+}
+
+#navbar a{
+    text-decoration: none; */
+    /* color: black; */
+/* } */
+/* .icon{
+    background-color: yellow;
+    color: purple;
+    font-size: 3.5em;
+    border-radius: 50px; */
+
+/* } */
+
+
+/* span{
+    border: 1.5em solid green;
+    border-radius: 50px;
+}
+
+span{
+    border-top: 1em solid red;
+    border-left: 0.5em dotted purple;
+/* } */
+/* *{ */
+    /* margin: 0px; */
+    
+
+/* 
+
+#heading{
+    border: 1px solid black;
+    padding: 50px;
+    background-color: purple;
+    margin: 0;
+    /* text-align: center; */
+
+
+/* div{
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    margin: auto;
+    background-color: aqua;
+
+}
+
+img{
+    width: 30%;
+    height: 30%; */ 
+
+
+    /* justify-items: auto; */
+/* } 
+
+/* sadasd */
+
+/* #head1{
+    background-color: powderblue;
+    width: 800px;
+    /* height: 100px; */
+/* }
+#head2{
+    background-color: pink;
+    min-width: 400px;
+    max-width: 600px;
+    height: 100px;
+} */
+
+/* div h1{
+    background-color: purple;
+} */ 
+
+
+*{
+    margin:0
+}
+
+
+
+#container{
+    /* display: inline-block; */
+    position: sticky;
+    /* left: 20px; */
+    top: 50%;
+    left: 50%;
+    /* top: 20px; */
+    /* left: 50%;
+    top: 50%; */
+    translate: -50% -50%;      
+
+
+
+    opacity: 0.4;
+    color: white;
+    font-size: 3em;
+    /* text-align: center; */
+    height: 200px;
+    width: 200px; 
+    background-color: blue;
+    padding: 10px;
+    border: 2px solid red
+}
+
+/* h1{
+    border: 5px solid;
+    display: inline-block;
+
+} */
+
+/* #heading1{
+    background-color: blue;
+}
+
+#heading2{
+    display: inline;
+    background-color: aquamarine;
+    width: 500px;
+    height: 500px;
+}
+
+#heading3{
+    display: inline-block;
+    background-color: red;
+    width: 500px;
+    height: 500px;
+}
+
+
+li{
+    border: 5px solid red;
+    list-style-type:square;
+    list-style-image: url(./icon.png);
+} */
+
+
+#parent{
+    background-color: green;
+    width: 600px;
+    height: 400px;
+    position: relative;
+}
+
+#child{
+    background-color: yellow;
+    width: 120px;
+    height: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}

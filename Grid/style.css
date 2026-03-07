@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#parent{
+    /* height: 800px; */
+    /* overflow: none; */
+    border: 4px solid red;
+
+    display: grid;
+    
+    gap: 5px;
+    
+    /* properties to center elements along gridboxes */
+    /* justify-items: center;
+    align-items: center; */
+    
+    /* properties to center along parent */
+    justify-content: center;
+    align-content: center;
+    
+    /* grid-auto-columns: 200px; */
+    grid-template-areas:  
+    "child1 child1 child1 child2 child2"
+    "child1 child1 child1 child2 child2"
+    "child3 child4 child5 child2 child2";
+    
+    grid-auto-flow: row;
+    
+    grid-template-columns: 200px 200px 200px 200px 200px 200px;
+    grid-auto-rows: 0.5fr ;
+
+}
+.child{
+    /* height: 50px;
+    width: 50px; */
+    /* background-color: blue; */
+    /* padding: 2em; */
+    font-size: 2em;
+    border: 2px solid black;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.child img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50px;
+}
+.child.icons{
+    background-color: black;
+    text-align: center;
+    
+    font-size: 20em;
+    z-index: -1;
+}
+.icons i{
+    font-size: 20em;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+}
